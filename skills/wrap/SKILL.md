@@ -42,6 +42,8 @@ branch. A note written after the push would sit uncommitted and never reach anot
 ## Steps
 
 1. **Tests gate** — run the project's test and typecheck commands.
+   - If the full test suite and typecheck already passed this session and no code has changed since,
+     use that result and say so instead of running them again.
    - Full wrap: if either fails, fix it. If it cannot be fixed this session, **stop and ask** the user
      whether to keep working on it or switch to a handoff. Never commit a red tree, and never drop
      the failure silently: in a handoff it goes in the note under **Deferred**.
